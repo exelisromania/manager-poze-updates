@@ -629,3 +629,23 @@ button.update-toast { cursor: pointer; color: var(--text); padding: 10px 16px; }
 .cd-yes { background: linear-gradient(135deg, #c9452f, #e4573f) !important; }
 .del-btn { color: #ffb4a6; }
 .del-btn:hover { background: #e4573f33 !important; border-color: #e4573f88 !important; }
+.ls-pv { z-index: 1; }
+.ls-level { position: absolute; z-index: 3; left: 50%; bottom: 14px; translate: -50% 0; display: flex; flex-direction: column; align-items: center; padding: 7px 14px; border-radius: 12px;
+  background: #120c22dd; border: 1px solid #b57bff77; font-size: 13px; font-weight: 600; white-space: nowrap; box-shadow: 0 0 24px #7b3fe466; }
+.ls-level span { font-weight: 400; font-size: 11px; color: var(--muted); }
+.ls-scan, .ls-face, .ls-parts { z-index: 2; }
+
+/* ---------- Înainte / după ---------- */
+.cmp { position: fixed; inset: 0; z-index: 190; display: flex; flex-direction: column; background: #07050ef7; }
+.cmp-top { display: flex; justify-content: space-between; align-items: center; padding: 46px 24px 10px; }
+.cmp-tools { display: flex; gap: 8px; }
+.cmp-stage { flex: 1; min-height: 0; display: grid; place-items: center; padding: 0 24px; }
+.cmp-box { position: relative; height: 100%; width: 100%; overflow: hidden; border-radius: 16px; cursor: ew-resize; touch-action: none; user-select: none; }
+.cmp-zoom { position: absolute; inset: 0; transition: transform .35s cubic-bezier(.22, 1, .36, 1); }
+.cmp-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.cmp-line { position: absolute; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: #fff; box-shadow: 0 0 14px #b57bff; pointer-events: none; }
+.cmp-line span { position: absolute; top: 50%; left: 50%; translate: -50% -50%; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg, #7b3fe4, #b57bff); box-shadow: 0 6px 24px #0009; }
+.cmp-lab { position: absolute; top: 14px; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #000a; backdrop-filter: blur(6px); pointer-events: none; }
+.cmp-lab.l { left: 14px; } .cmp-lab.r { right: 14px; background: #7b3fe4cc; }
+.cmp-foot { display: flex; align-items: center; justify-content: flex-end; gap: 10px; padding: 14px 24px 20px; }
+.cmp-foot .muted { margin-right: auto; font-size: 13px; }
