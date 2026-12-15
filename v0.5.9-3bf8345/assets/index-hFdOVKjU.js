@@ -26386,6 +26386,27 @@ function LiveStudio({ photo, face, st, result, onHide, onClose, onCancel }) {
 // src/renderer/src/changelog.js
 var CHANGELOG = [
 	{
+		version: "0.5.9",
+		date: "2026-12-15",
+		title: "Dă-i viață: clipuri fluide",
+		items: [
+			"Clipurile nu se mai blochează: fiecare cadru e salvat la timpul lui exact, chiar dacă PC-ul e ocupat (înainte apărea o oprire de 2–3 secunde)",
+			"Salvarea clipului e mult mai rapidă",
+			"Conturul capului nu se mai strâmbă, iar liniile drepte din fundal (tavan, uși) stau drepte",
+			"Corpul se mișcă mai blând și mai natural"
+		]
+	},
+	{
+		version: "0.5.8",
+		date: "2026-12-14",
+		title: "Dă-i viață: se mișcă tot omul",
+		items: [
+			"Pe lângă cap, acum se mișcă și corpul: pieptul respiră, umerii urmează capul, părul vine ușor după mișcare",
+			"Fiecare persoană din poză are ritmul ei",
+			"În fundalul îndepărtat (copaci, iarbă, cer) apare o adiere discretă de vânt"
+		]
+	},
+	{
 		version: "0.5.7",
 		date: "2026-12-14",
 		title: "Înainte / după + Dă-i viață pe niveluri",
